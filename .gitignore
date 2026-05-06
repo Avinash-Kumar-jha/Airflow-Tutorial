@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Airflow logs
+logs/
+# Airflow database
+airflow.db
+# Airflow configuration
+airflow.cfg
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# VSCode settings
+.vscode/
+# PyCharm settings
+.pycharm/
+index.html
+docker-compose.yml
+readme.md
